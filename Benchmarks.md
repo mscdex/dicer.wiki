@@ -1,6 +1,12 @@
 4/7/2013
 --------
 
+Setup:
+
+  * node v0.10.3 64-bit
+  * Windows 7 x64
+  * Core i7-3770k @ 3.5GHz / 32GB DDR3 1600 RAM
+
 Using 'bench-multipart-parser.js' from node-formidable:
 ```
 dicer@v0.0.3 (streaming): 2857.14 mb/sec
