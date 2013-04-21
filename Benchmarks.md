@@ -9,8 +9,8 @@ Setup:
 
 Using 'bench-multipart-parser.js' from node-formidable:
 ```
-dicer@v0.0.3 (streaming): 2857.14 mb/sec
-formdiable@v1.0.13 (streaming): 1282.05 mb/sec
-parted@v0.1.1 (streaming): 980.39 mb/sec
-multipartser@v1.0.1 (streaming): 598.80 mb/sec
+dicer@v0.0.3: 2857.14 mb/sec
+formdiable@v1.0.13: 1282.05 mb/sec
+parted@v0.1.1: 980.39 mb/sec
+multipartser@v1.0.1: 598.80 mb/sec
 ```
