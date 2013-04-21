@@ -8,9 +8,10 @@ Setup:
   * Core i7-3770k @ 3.5GHz / 32GB DDR3 1600 RAM
 
 Using 'bench-multipart-parser.js' from node-formidable:
-```
-dicer@v0.0.3: 2857.14 mb/sec
-formdiable@v1.0.13: 1282.05 mb/sec
-parted@v0.1.1: 980.39 mb/sec
-multipartser@v1.0.1: 598.80 mb/sec
-```
+
+| Module        | Version       | Speed (MB/sec) |
+| ------------- | ------------- | --------------:|
+| dicer         | 0.0.3         | 2857.14        |
+| formidable    | 1.0.13        | 1282.05        |
+| parted        | 0.1.1         | 980.39         |
+| multipartser  | 1.0.1         | 598.80         |
