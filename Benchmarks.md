@@ -9,13 +9,13 @@ Setup:
 
 Using 'bench-multipart-parser.js' from node-formidable:
 
-| Module        | Version       | Speed (MB/sec) | Notes |
-| ------------- | ------------- | --------------:|-|
-| dicer         | 0.1.3         | 2702.70        | ([busboy uses dicer](https://github.com/mscdex/busboy/issues/82#issuecomment-114019002)) |
-| formidable    | 1.0.14        | 1265.05        | |
-| multiparty    | 2.1.8         | 1219.51        | |
-| parted        | 0.1.1         | 970.87         | |
-| multipartser  | 1.0.1         | 595.24         | |
+| Module        | Version       | Speed (MB/sec) |
+| ------------- | ------------- | --------------:|
+| dicer         | 0.1.3         | 2702.70        |
+| formidable    | 1.0.14        | 1265.05        |
+| multiparty    | 2.1.8         | 1219.51        |
+| parted        | 0.1.1         | 970.87         |
+| multipartser  | 1.0.1         | 595.24         |
 
 --------------------------------------------------------------------------
 
